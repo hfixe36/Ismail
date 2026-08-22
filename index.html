@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ismail — Data Science & Software Engineering</title>
+  <link rel="icon" type="image/png" href="image.png">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">ISM<span class="accent">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero__content">
+      <p class="hero__eyebrow"><span class="terminal-prompt">$ whoami</span></p>
+      <h1 class="hero__name">Ismail<span class="cursor">_</span></h1>
+      <p class="hero__role">Bachelor of Data Science <span class="divider">&amp;</span> Software Engineering</p>
+      <p class="hero__bio">
+        I turn raw data into insight and build interfaces that make those insights felt.
+        Currently studying at the intersection of code, statistics, and human experience.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="code-block">
+        <div class="code-block__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="code-block__label">ismail.js</span>
+        </div>
+        <pre class="code-block__body"><code><span class="c-keyword">const</span> <span class="c-var">ismail</span> = {
+  <span class="c-key">role</span>: <span class="c-str">"Data Scientist"</span>,
+  <span class="c-key">skills</span>: [
+    <span class="c-str">"HTML &amp; CSS"</span>,
+    <span class="c-str">"JavaScript"</span>,
+    <span class="c-str">"PHP"</span>,
+    <span class="c-str">"Data Analysis"</span>,
+    <span class="c-str">"Data Science"</span>,
+    <span class="c-str">"Social Media"</span>
+  ],
+  <span class="c-key">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Expertise</span>
+        <h2 class="section__title">What I Bring</h2>
+      </div>
+      <div class="skills__grid">
+
+        <!-- HTML & CSS -->
+        <div class="skill-card" data-aos>
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="32" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M14 16L9 20L14 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M26 16L31 20L26 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 14L18 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-card__title">HTML &amp; CSS</h3>
+          <p class="skill-card__desc">Crafting semantic, responsive web pages with clean structure and polished styling that works across all devices.</p>
+          <div class="skill-card__tags">
+            <span class="tag">Responsive Design</span>
+            <span class="tag">Flexbox &amp; Grid</span>
+            <span class="tag">Animations</span>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="skill-card skill-card--highlight" data-aos>
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="32" height="32" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M14 26C14 28 15.5 29 17.5 29C19.5 29 21 27.8 21 26C21 24 19.5 23.3 17.5 22.5C15.5 21.7 14.5 21 14.5 19.5C14.5 18 15.8 17 17.5 17C19 17 20 17.8 20.5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M25 17V26C25 28 24 29 22.5 29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-card__title">JavaScript</h3>
+          <p class="skill-card__desc">Building dynamic, interactive web experiences — from DOM manipulation and APIs to modern ES6+ patterns and async logic.</p>
+          <div class="skill-card__tags">
+            <span class="tag">ES6+</span>
+            <span class="tag">DOM &amp; Events</span>
+            <span class="tag">Fetch API</span>
+          </div>
+        </div>
+
+        <!-- PHP -->
+        <div class="skill-card skill-card--highlight" data-aos>
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="20" cy="20" rx="16" ry="10" stroke="currentColor" stroke-width="2"/>
+              <path d="M14 16L11 24H14L15 21H18C20 21 21 20 21 18.5C21 17 20 16 18 16H14Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M23 16L20 24H23L24 21H27C29 21 30 20 30 18.5C30 17 29 16 27 16H23Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-card__title">PHP</h3>
+          <p class="skill-card__desc">Developing server-side logic, handling form submissions, connecting to databases, and building dynamic web applications.</p>
+          <div class="skill-card__tags">
+            <span class="tag">Server-side</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Forms &amp; Auth</span>
+          </div>
+        </div>
+
+        <!-- Data Analysis -->
+        <div class="skill-card" data-aos>
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 30L14 18L20 24L26 14L34 30H6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="20" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="skill-card__title">Data Analysis</h3>
+          <p class="skill-card__desc">Exploring datasets, identifying patterns, and communicating findings through clear visualizations and actionable summaries.</p>
+          <div class="skill-card__tags">
+            <span class="tag">EDA</span>
+            <span class="tag">Visualization</span>
+            <span class="tag">Statistics</span>
+          </div>
+        </div>
+
+        <!-- Data Science -->
+        <div class="skill-card" data-aos>
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="5" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 6C20 6 12 10 12 20C12 30 20 34 20 34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M20 6C20 6 28 10 28 20C28 30 20 34 20 34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="6" y1="20" x2="34" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-card__title">Data Science</h3>
+          <p class="skill-card__desc">Applying machine learning and statistical modelling to build predictive systems and extract deep insights from complex data.</p>
+          <div class="skill-card__tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Python</span>
+            <span class="tag">Modelling</span>
+          </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="skill-card" data-aos>
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="8" width="28" height="18" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M13 32H27" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M20 26V32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 17L17 14L20 17L23 14L26 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-card__title">Social Media Management</h3>
+          <p class="skill-card__desc">Planning and executing content strategies, growing audiences, and analysing engagement metrics across platforms.</p>
+          <div class="skill-card__tags">
+            <span class="tag">Strategy</span>
+            <span class="tag">Content Creation</span>
+            <span class="tag">Analytics</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Work</span>
+        <h2 class="section__title">Selected Projects</h2>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="data">Data</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid">
+
+        <div class="project-card" data-category="data">
+          <div class="project-card__number">01</div>
+          <div class="project-card__body">
+            <span class="project-card__type">Data Analysis</span>
+            <h3 class="project-card__title">Sales Trend Dashboard</h3>
+            <p class="project-card__desc">Explored and visualised a retail dataset to uncover seasonal trends and product performance insights using Python and Matplotlib.</p>
+            <div class="project-card__stack">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-card__number">02</div>
+          <div class="project-card__body">
+            <span class="project-card__type">JavaScript</span>
+            <h3 class="project-card__title">Interactive Quiz App</h3>
+            <p class="project-card__desc">A fully dynamic quiz application built with vanilla JavaScript — featuring a timer, score tracking, and animated question transitions with no frameworks.</p>
+            <div class="project-card__stack">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-card__number">03</div>
+          <div class="project-card__body">
+            <span class="project-card__type">PHP &amp; Web Dev</span>
+            <h3 class="project-card__title">Student Registration System</h3>
+            <p class="project-card__desc">A PHP-powered web application for managing student records — with secure login, form validation, MySQL database storage, and an admin dashboard.</p>
+            <div class="project-card__stack">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">HTML &amp; CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-card__number">04</div>
+          <div class="project-card__body">
+            <span class="project-card__type">Web Development</span>
+            <h3 class="project-card__title">Personal Budget Tracker</h3>
+            <p class="project-card__desc">A clean, responsive web app built with HTML, CSS &amp; JavaScript to help users log and visualise their monthly expenses in real time.</p>
+            <div class="project-card__stack">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="social">
+          <div class="project-card__number">05</div>
+          <div class="project-card__body">
+            <span class="project-card__type">Social Media</span>
+            <h3 class="project-card__title">Brand Growth Campaign</h3>
+            <p class="project-card__desc">Designed and executed a 30-day content calendar for a local brand, growing engagement by analysing post performance data weekly.</p>
+            <div class="project-card__stack">
+              <span class="tag">Strategy</span>
+              <span class="tag">Analytics</span>
+              <span class="tag">Content</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="section__header">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">Let's Work Together</h2>
+        </div>
+        <p class="contact__sub">Open to internships, freelance projects, and collaborations. Drop me a message and I'll get back to you.</p>
+
+        <!-- Contact Form (PHP-ready) -->
+        <!-- Contact Form -->
+        <div class="contact__form-wrap">
+          <form
+            action="https://formspree.io/f/xyegvvnk"
+            method="POST"
+            id="contactForm"
+          >
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="e.g. John Doe"
+                required
+              />
+            </div>
+        
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+        
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+            </div>
+        
+            <button class="btn btn--primary" type="submit" id="sendBtn">
+              Send Message
+            </button>
+        
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+          <p class="form-note" id="formNote"></p>
+        </div>
+
+        <div class="contact__links">
+          <a href="mailto:ismailkiwory@gmail.com" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            ismailkiwory@gmail.com
+          </a>
+          <a href="https://github.com/" target="_blank" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/ismail-hussein-33824a319/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BFnrZ%2B4bcR7GHZs0zCpoZxw%3D%3D" target="_blank" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed &amp; Built by <span class="accent">Ismail</span> &copy; 2025</p>
+  </footer>
+
+  <!-- Scroll-to-top button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
